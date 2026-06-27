@@ -1,0 +1,11 @@
+{
+    "profile": "a2dp",
+    "tx_id": "<A2DP source addr or name>",
+    "rx_id": "<A2DP sink addr or name>",
+    "data_path": "/path/to/a2dp_data.csv",
+    "msg_path": "/path/to/message.csv",
+    "rssi_dir": "/path/to/rssi_txt_dir",
+    "output_dir": "/path/to/output",
+    "fig_title": "A2DP ACL",
+    "app_label": "A/V"
+}

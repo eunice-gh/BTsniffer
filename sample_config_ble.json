@@ -1,0 +1,11 @@
+{
+    "profile": "ble",
+    "tx_id": "60:81:B2:5E:D7:29",
+    "rx_id": "58:C7:52:94:E6:21",
+    "data_path": "/path/to/ble_data.csv",
+    "msg_path": "/path/to/message.csv",
+    "rssi_dir": "/path/to/rssi_txt_dir",
+    "output_dir": "/path/to/output",
+    "fig_title": "BLE",
+    "app_label": ""
+}
